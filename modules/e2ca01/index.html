@@ -7,7 +7,7 @@
 
 <style>
   /* cagri-hap — En sıkışık çağrı — sayfa ortasında az yer kaplayan bildirim kapsülü. */
-  .modulex-cagri-hap { box-sizing: border-box; width: 100%; padding: --bosluk-- 20px; background: --bg--; color: --text--; font-size: 1rem; line-height: 1.6; font-family: var(--mx-font-sans, inherit); overflow-wrap: break-word; }
+  .modulex-cagri-hap { box-sizing: border-box; width: 100%; padding: --bosluk-- 20px; background: --bg--; color: --yaziRenk--; font-size: 1rem; line-height: 1.6; font-family: var(--mx-font-sans, inherit); overflow-wrap: break-word; }
   .modulex-cagri-hap *, .modulex-cagri-hap *::before, .modulex-cagri-hap *::after { box-sizing: border-box; }
   /* ham/css.css «* { font-size: 14px }» kalıtımı keser — modül içinde boyut üstten gelsin (ikon yazı tipi hariç) */
   .modulex-cagri-hap :where(*:not(.material-symbols-outlined)) { font-size: inherit; }
@@ -30,12 +30,12 @@
   .modulex-cagri-hap-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-block-start: 8px; }
   .modulex-cagri-hap-dugme { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 12px 22px; border: 2px solid --accent--; border-radius: 999px; background: --accent--; color: --accentText--; font-weight: 700; text-decoration: none; transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease; }
   .modulex-cagri-hap-dugme:hover { transform: translateY(-2px); }
-  .modulex-cagri-hap-dugme--ikincil { background: transparent; color: --text--; border-color: --cizgi--; }
+  .modulex-cagri-hap-dugme--ikincil { background: transparent; color: --yaziRenk--; border-color: --cizgi--; }
   .modulex-cagri-hap-dugme--ikincil:hover { border-color: --accent--; }
   .modulex-cagri-hap-dugme .material-symbols-outlined { font-size: 20px; }
 
   .modulex-cagri-hap-kapsul { display: flex; align-items: center; gap: 20px; padding: 12px; padding-inline-end: 12px; border: 1px solid --cizgi--; border-radius: 999px; background: --kartBg--; transition: box-shadow 0.3s ease, border-color 0.3s ease; }
-  .modulex-cagri-hap-kapsul:hover { border-color: --accent--; box-shadow: 0 16px 32px -24px color-mix(in srgb, --text-- 70%, transparent); }
+  .modulex-cagri-hap-kapsul:hover { border-color: --accent--; box-shadow: 0 16px 32px -24px color-mix(in srgb, --yaziRenk-- 70%, transparent); }
   .modulex-cagri-hap-daire { display: grid; place-items: center; flex: none; width: 64px; height: 64px; border-radius: 50%; background: --accent--; color: --accentText--; }
   .modulex-cagri-hap-daire .material-symbols-outlined { font-size: 30px; animation: modulex-cagri-hap-salla 3s ease-in-out infinite; }
   .modulex-cagri-hap-yazi { flex: 1; display: grid; gap: 2px; min-width: 0; }
