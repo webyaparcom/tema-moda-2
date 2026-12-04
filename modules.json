@@ -251,7 +251,8 @@
           "tr": "Bandı başlat",
           "en": "Resume ticker",
           "ar": "تشغيل الشريط"
-        }
+        },
+        "showNote": false
       },
       "version": "1.0.0",
       "icon": "payments",
