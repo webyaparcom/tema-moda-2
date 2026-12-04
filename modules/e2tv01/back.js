@@ -110,7 +110,7 @@ var active = [];
 var i;
 for (i = 0; i < products.length; i++) {
   var ep = t3vEnrich(products[i]);
-  if (ep && ep.status !== "stop") active.push(ep);
+  if (ep && ep.status !== "stop" && ep.status !== "pause") active.push(ep);
 }
 
 var maxPerTab = parseInt(json.desing && json.desing.showCount, 10) || 8;
