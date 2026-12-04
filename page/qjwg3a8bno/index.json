@@ -39,7 +39,7 @@
     "ar": "فستان ميدي"
   },
   "date": "2026-11-05T22:23:48.251Z",
-  "update": "2026-11-14T13:53:33.575Z",
+  "update": "2026-12-03T21:51:23.633Z",
   "desc": {
     "kumas": {
       "tr": "%100 viskon",
@@ -58,5 +58,6 @@
   "stock_status": "in_stock",
   "image": "/img/moda-urun-elbise.webp",
   "badges": [],
-  "sku": "midi-elbise"
+  "sku": "midi-elbise",
+  "bedenTablosu": "elbise"
 }
